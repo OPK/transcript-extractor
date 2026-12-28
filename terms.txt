@@ -1,0 +1,104 @@
+# Search terms for scan.py — plain text, one term or phrase per line.
+# Add your own lines, delete lines you don't want. Lines starting with
+# # are notes and are ignored. Capital letters don't matter.
+#
+# End a term with * to match any word that starts with it:
+#   deport*  finds deport, deported, deportation...
+#
+# This list contains offensive words on purpose: they are the search
+# terms a hate-speech researcher or moderator hunts for. A match is a
+# flag for a human to read in context, never a verdict on its own.
+
+# --- Anti-Jewish terms and references ---
+jew
+jews
+jewish
+zionist*
+israel*
+holocaust
+nazi*
+hitler
+semit*
+synagogue
+rabbi
+goy*
+kike*
+
+# --- Anti-Muslim terms and references ---
+muslim*
+islam*
+mosque
+arab*
+lebanese
+lebo
+sharia
+halal
+burqa
+niqab
+hijab
+towel head
+sand nigger
+
+# --- First Nations references ---
+aborigin*
+indigenous
+first nations
+boong
+
+# --- Other racial and ethnic slurs and labels ---
+african*
+sudanese
+asian*
+chinese
+indian*
+paki*
+wog*
+nigger*
+nigga*
+coon
+chink*
+gook*
+slope
+curry
+coloured
+half-caste
+ethnic*
+
+# --- Migration and demographic phrases ---
+immigrant*
+migrant*
+refugee*
+deport*
+boat people
+queue jumper*
+illegal
+illegals
+white australia
+
+# --- Dehumanising and violent phrases ---
+savage
+savages
+primitive
+tribal
+jungle
+monkey*
+ape
+apes
+lynch*
+hang him
+hang the
+hang her
+hang them
+string him up
+string them up
+gas the
+gas them
+exterminate
+cleanse
+cleansing
+racis*
+race
+black
+blacks
+white
+whites

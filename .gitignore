@@ -1,0 +1,7 @@
+fwenv/
+__pycache__/
+audio/
+transcripts/
+captions/
+*.mp3
+*.vtt
